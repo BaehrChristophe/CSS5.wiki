@@ -19,4 +19,4 @@ Mieux se préparer est le premier pas de la réussite d'un projet.
 
 La présentation projetée [est ici](https://github.com/BaehrChristophe/CSS5/blob/main/Presentation-webinaire-230223_VFinale.pptx)
 
-La vidéo du Webinaire [est ici](https://youtu.be/Twl0VURqPNg)
+La vidéo du Webinaire [est ici](https://youtu.be/Hj67SUXE2Ng)
