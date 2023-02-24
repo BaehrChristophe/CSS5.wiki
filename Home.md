@@ -13,5 +13,6 @@ Le livret pour les ressortissants et les candidats aux concours de la CSS5 [est 
 
 ***
 ## Le webinaire de présentation des concours CSS5 2023
-Mieux se préparer est le premier pas de la réussite d'un projet
+Mieux se préparer est le premier pas de la réussite d'un projet.
+
 La présentation projetée [est ici](https://github.com/BaehrChristophe/CSS5/blob/main/Presentation-webinaire-230223_VFinale.pptx)
