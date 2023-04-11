@@ -6,7 +6,7 @@
 La CSS5 de l'IRD est la commission scientifique sectorielle sur la Science des Données et des Modèles.
 
 La recherche en Sciences des Données et des Modèles a pour objectif de développer des méthodes innovantes et/ou de lever des verrous méthodologiques pour la manipulation des données et des modèles mis en jeu pour répondre aux questions scientifiques et aux grands enjeux de l’IRD, et/ou pour poursuivre un objectif de modération des ressources numériques. 
-Les activités conduites en CSS Sciences des Données et des Modèles se situent à l’intersection des différents départements scientifiques de l’IRD et domaines disciplinaires couverts par les CSS 1 à 4 (voir Commissions Scientifiques Sectorielles) et participent à l’innovation méthodologique et à son transfert (dans un domaine disciplinaire) en matière d’acquisition et d’exploration de données pouvant être hétérogènes, complexes ou massives, de modélisation (mathématiques et/ou numérique) et d’analyse, de représentation/visualisation des données et de leur libre diffusion.
+Les activités conduites en CSS Sciences des Données et des Modèles se situent à l’intersection des différents départements scientifiques de l’IRD et domaines disciplinaires couverts par les CSS 1 à 5 (voir Commissions Scientifiques Sectorielles) et participent à l’innovation méthodologique et à son transfert (dans un domaine disciplinaire) en matière d’acquisition et d’exploration de données pouvant être hétérogènes, complexes ou massives, de modélisation (mathématiques et/ou numérique) et d’analyse, de représentation/visualisation des données et de leur libre diffusion.
 
 
 ***
