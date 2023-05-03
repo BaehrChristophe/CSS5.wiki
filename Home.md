@@ -10,6 +10,10 @@ Les activités conduites en CSS Sciences des Données et des Modèles se situent
 
 
 ***
+## Cartographie des compétences des ressortissants de la CSS5
+Jean Le Fur a réalisé et maintient à jour une cartographie des compétences des ressortissants de la CSS5, que nous [retrouvons ici](http://vminfotron-dev.mpl.ird.fr:8080/css5/)
+
+***
 ## Livret à l'usage des ressortissants, postulants et futurs impétrants à la CSS5
 Le livret pour les ressortissants et les candidats aux concours de la CSS5 [est ici](https://github.com/BaehrChristophe/CSS5/blob/main/Guide_du_candidat_et_du_ressortissant_de_la_CSS5%20V1.pdf)
 
